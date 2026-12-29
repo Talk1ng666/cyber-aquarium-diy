@@ -38,7 +38,7 @@
 #define TFT_INVERT    1           // 颜色像底片改 0
 #define TFT_Y_OFFSET  0           // 画面纵向错位/残影试 80
 #define SW_ROT        1           // 画面方向 0/1/2/3（所有场景统一跟着转）
-#define BORDER_PX     10          // 棱镜外圈遮黑宽度(px)，0 = 不遮
+#define BORDER_PX     6           // 棱镜外圈遮黑宽度(px)：30mm 棱镜默认 6；若用 25.4mm 棱镜配转接框改成 10
 #define FPS_TARGET    30
 
 #define BTN_BOOT      9           // ESP32-C3 SuperMini 板载 BOOT 键（按下为低电平）

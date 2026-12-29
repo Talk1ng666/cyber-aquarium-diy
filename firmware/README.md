@@ -20,7 +20,7 @@
 ## 工程目录
 
 ```
-firmware/
+cyber-aquarium-firmware/
 ├── platformio.ini            # PlatformIO 配置
 ├── src/
 │   ├── main.cpp              # 固件 v3 主程序（含全部 5 个场景与粒子池）
@@ -66,7 +66,7 @@ firmware/
 ## 烧录方式 A：PlatformIO（推荐）
 
 1. VS Code 安装 `PlatformIO IDE` 扩展（首次下载工具链需稳定网络）。
-2. 用 VS Code 打开本目录 `firmware` 文件夹，点左下角 ✓ 编译、→ 上传。
+2. 用 VS Code 打开 `cyber-aquarium-firmware` 文件夹，点左下角 ✓ 编译、→ 上传。
 3. 若提示 `Failed to connect`：**按住 BOOT → 插 USB → 松开 BOOT** 再上传，传完按一下 RST。
 
 ## 烧录方式 B：Arduino IDE
@@ -96,7 +96,7 @@ firmware/
 | 顶部接线宏 | `TFT_SCK/MOSI/CS/DC/RST/BLK` | 引脚映射，按实接线改 |
 | 显示校准 | `SW_ROT` (0~3) | 画面旋转方向（所有场景与背景统一旋转） |
 | 显示校准 | `TFT_INVERT` / `TFT_SPI_HZ` / `TFT_Y_OFFSET` | 反色、SPI 频率、纵向偏移 |
-| 光学 | `BORDER_PX` | 棱镜外圈遮黑宽度（25.4 mm 棱镜用 10） |
+| `BORDER_PX` | 棱镜外圈遮黑宽度（**30mm 棱镜默认 6**；25.4mm 棱镜配转接框改 10） |
 | 场景 | `DEFAULT_SCENE` | 开机默认进入哪个场景（0~4） |
 | 场景 | `AUTO_CYCLE_MS` | 自动轮播间隔毫秒数，0 = 只手动切换 |
 | 场景 | `SNOW_COUNT` | 圣诞树同屏雪花数量 |
