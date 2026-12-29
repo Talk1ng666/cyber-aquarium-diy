@@ -1,0 +1,11 @@
+* text=auto
+*.cpp text eol=lf
+*.h text eol=lf
+*.py text eol=lf
+*.ini text eol=lf
+*.md text eol=lf
+*.bat text eol=crlf
+*.3mf binary
+*.stl binary
+*.gif binary
+*.png binary
